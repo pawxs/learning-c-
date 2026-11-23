@@ -1,0 +1,9 @@
+# only sources go into git; built programs (no extension) stay out
+*
+!*/
+!*.c
+!*.h
+!Makefile
+!*.md
+!compile_flags.txt
+!.gitignore
